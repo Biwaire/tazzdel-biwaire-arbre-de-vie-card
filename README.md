@@ -4,6 +4,8 @@ L'**arbre de vie** animé de **tazzdel** en carte Home Assistant : les racines s
 
 La carte détecte toute seule les batteries **Izypower / Isypower** ou **Zendure**, ainsi que le compteur réseau, le solaire, la voiture et le ballon.
 
+![Arbre de vie](images/arbre-de-vie.jpg)
+
 ## Installation
 
 **Home Assistant 2026.11 ou plus récent** : Paramètres → Marketplace → Ajouter depuis un lien → `https://github.com/Biwaire/Tazzdel-Biwaire-arbre-de-vie-card`.
