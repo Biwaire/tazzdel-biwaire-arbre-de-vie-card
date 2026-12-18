@@ -8,7 +8,7 @@ La carte détecte toute seule les batteries **Izypower / Isypower** ou **Zendure
 
 La carte détecte toute seule les batteries **Izypower / Isypower** ou **Zendure**, ainsi que le compteur réseau, le solaire, la voiture et le ballon.
 
-💡 **Détection automatique** : laisse-la faire à l’installation, puis corrige dans l’éditeur visuel (section « Capteurs ») ou en YAML les capteurs qui ne sont pas les bons (réseau, voiture, solaire…). Ce que tu saisis a toujours la priorité sur la détection.
+> 💡 **Détection automatique** : laisse-la faire à l’installation, puis corrige dans l’éditeur visuel (section « Capteurs ») ou en YAML les capteurs qui ne sont pas les bons (réseau, voiture, solaire…). Ce que tu saisis a toujours la priorité sur la détection.
 
 ## Installation
 
